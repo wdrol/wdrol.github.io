@@ -392,3 +392,38 @@ footer .quit-sibelius:hover
 {
     border: 1px solid #d1d1d1;
 }
+
+.m-taller
+{
+    margin-bottom: 1.5rem;
+}
+
+.move-up
+{
+    top: -0.5rem;
+    position: relative;
+}
+
+p , .work-sample
+{
+    margin: 0;
+    padding: 0;
+    margin-bottom: 1rem;
+}
+
+.start-section
+{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: .35rem dashed #ddd;
+}
+
+.dark .start-section
+{
+    border-color: #555;
+}
+
+.work-sample img
+{
+    border: none;
+}

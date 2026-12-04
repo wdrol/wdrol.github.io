@@ -393,9 +393,14 @@ footer .quit-sibelius:hover
     border: 1px solid #d1d1d1;
 }
 
-.m-taller
+.m-tall
 {
     margin-bottom: 1.5rem;
+}
+
+.m-taller
+{
+    margin-bottom: 2rem;
 }
 
 .move-up
